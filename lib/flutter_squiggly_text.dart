@@ -3,7 +3,7 @@
 /// Use [SquigglyText] for static or animated underlines, optional grapheme
 /// animation, and pointer interaction while retaining Flutter text layout and
 /// accessibility semantics.
-library flutter_squiggly_text;
+library;
 
 import 'dart:ui' as ui;
 import 'dart:math' as math;

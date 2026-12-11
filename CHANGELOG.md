@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Upgraded the development dependency `flutter_lints` from `^3.0.0` to
+  `^6.0.0`. The package itself has no runtime dependency changes.
+- Fixed the `unnecessary_library_name` lint by using an unnamed `library;`
+  directive. The library documentation is unchanged.
+
 ## 0.1.9 - 2026-10-02
 
 - Pointed the README report link at this repository.
