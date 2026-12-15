@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 0.1.10 - 2026-12-15
+
 - Upgraded the development dependency `flutter_lints` from `^3.0.0` to
   `^6.0.0`. The package itself has no runtime dependency changes.
 - Aligned `pubspec.yaml` with the locked `flutter_lints` 6.0.0 and raised the
