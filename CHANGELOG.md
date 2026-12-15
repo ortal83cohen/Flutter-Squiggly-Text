@@ -9,6 +9,8 @@
 - Migrated from the deprecated `package:flutter/material.dart` to
   `package:material_ui/material_ui.dart`. The package now depends on
   `material_ui` `^1.14.0`; the public API is unchanged.
+- Upgraded the example app's Android Gradle Plugin from 9.1.0 to 9.1.1, the
+  minimum version required by current Flutter, to fix the debug APK CI build.
 - Fixed the `unnecessary_library_name` lint by using an unnamed `library;`
   directive. The library documentation is unchanged.
 
