@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 0.1.11 - 2026-12-15
+
+- Automated patch release from main.
+
 ## 0.1.10 - 2026-12-15
 
 - Upgraded the development dependency `flutter_lints` from `^3.0.0` to
