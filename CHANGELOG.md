@@ -4,6 +4,11 @@
 
 - Upgraded the development dependency `flutter_lints` from `^3.0.0` to
   `^6.0.0`. The package itself has no runtime dependency changes.
+- Aligned `pubspec.yaml` with the locked `flutter_lints` 6.0.0 and raised the
+  example app's minimum Flutter version to 3.50.0 to match the package.
+- Migrated from the deprecated `package:flutter/material.dart` to
+  `package:material_ui/material_ui.dart`. The package now depends on
+  `material_ui` `^1.14.0`; the public API is unchanged.
 - Fixed the `unnecessary_library_name` lint by using an unnamed `library;`
   directive. The library documentation is unchanged.
 

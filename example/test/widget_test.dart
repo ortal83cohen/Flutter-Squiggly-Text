@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:flutter_squiggly_text/flutter_squiggly_text.dart';
 import 'package:flutter_squiggly_text_example/main.dart';
